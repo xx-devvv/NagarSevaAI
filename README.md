@@ -5,7 +5,7 @@
     <strong>AI-Powered Civic Grievance & Community Safety Platform</strong>
   </p>
   <p align="center">
-    <a href="https://client-xx-devvv-xx-devv.vercel.app">Live Demo</a>
+    <a href="https://nagar-seva-ai-xx-devv.vercel.app">Live Demo</a>
     ·
     <a href="https://github.com/xx-devvv/NagarSevaAI">GitHub</a>
     ·
@@ -19,7 +19,7 @@
 
 NagarSeva empowers citizens to report public infrastructure issues and unsafe areas using AI-powered analysis, real-time GPS tracking, and automatic routing to the correct government authority. The application works **out of the box in demo mode** without any external API keys or paid services.
 
-**🔗 Live Demo:** [https://client-xx-devvv-xx-devv.vercel.app](https://client-xx-devvv-xx-devv.vercel.app)
+**🔗 Live Demo:** [https://nagar-seva-ai-xx-devv.vercel.app](https://nagar-seva-ai-xx-devv.vercel.app)
 
 ---
 
@@ -133,7 +133,7 @@ The API server starts on **port 8000**. Interactive API documentation is availab
 
 ### 3. Explore the App
 
-Open [https://client-xx-devvv-xx-devv.vercel.app](https://client-xx-devvv-xx-devv.vercel.app) or run locally. Everything works immediately with:
+Open [https://nagar-seva-ai-xx-devv.vercel.app](https://nagar-seva-ai-xx-devv.vercel.app) or run locally. Everything works immediately with:
 
 - **10 pre-seeded demo complaints** stored in SQLite
 - **Mock AI analysis** — no API key required
@@ -173,7 +173,7 @@ python -m uvicorn app.main:app --reload --port 8000
 | PostgreSQL | Production database | SQLite (zero-config, built-in) |
 | Redis + Celery | Background task processing | Not required for demo |
 
-> **⚠️ Note:** The [live demo](https://client-xx-devvv-xx-devv.vercel.app) deploys the frontend only. It gracefully falls back to built-in demo data when the backend is unreachable — all features work visually. For the full experience with the persistent SQLite backend, run locally.
+> **⚠️ Note:** The [live demo](https://nagar-seva-ai-xx-devv.vercel.app) deploys the frontend only. It gracefully falls back to built-in demo data when the backend is unreachable — all features work visually. For the full experience with the persistent SQLite backend, run locally.
 
 > **No paid API keys are needed.** The app runs fully in demo mode out of the box.
 
@@ -257,7 +257,7 @@ No registration is required. On the login page, click one of these buttons:
 | **Track** | Tracking ID search with animated status timeline |
 | **Authority** | Complaint list with filters, expandable details, status actions, escalation badges |
 
-> Visit the [live demo](https://client-xx-devvv-xx-devv.vercel.app) to see all pages in action.
+> Visit the [live demo](https://nagar-seva-ai-xx-devv.vercel.app) to see all pages in action.
 
 ---
 
@@ -282,7 +282,7 @@ This project is developed as part of a civic technology initiative. All rights r
 <div align="center">
   <p>Made with ❤️ for safer communities.</p>
   <p>
-    <a href="https://client-xx-devvv-xx-devv.vercel.app">Live Demo</a>
+    <a href="https://nagar-seva-ai-xx-devv.vercel.app">Live Demo</a>
     ·
     <a href="https://github.com/xx-devvv/NagarSevaAI">GitHub Repository</a>
   </p>
