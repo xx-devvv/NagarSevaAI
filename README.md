@@ -21,6 +21,24 @@ NagarSeva empowers citizens to report public infrastructure issues and unsafe ar
 
 **🔗 Live Demo:** [https://nagar-seva-ai-xx-devv.vercel.app](https://nagar-seva-ai-xx-devv.vercel.app)
 
+<p align="center">
+  <a href="https://github.com/xx-devvv/NagarSevaAI/stargazers">
+    <img src="https://img.shields.io/github/stars/xx-devvv/NagarSevaAI?style=flat-square&logo=github" alt="GitHub Stars" />
+  </a>
+  <a href="https://github.com/xx-devvv/NagarSevaAI">
+    <img src="https://img.shields.io/github/last-commit/xx-devvv/NagarSevaAI?style=flat-square&logo=git" alt="Last Updated" />
+  </a>
+  <a href="https://github.com/xx-devvv/NagarSevaAI">
+    <img src="https://img.shields.io/github/repo-size/xx-devvv/NagarSevaAI?style=flat-square&logo=files" alt="Repo Size" />
+  </a>
+  <a href="https://github.com/xx-devvv/NagarSevaAI/blob/main/LICENSE">
+    <img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License" />
+  </a>
+  <a href="https://nagar-seva-ai-xx-devv.vercel.app">
+    <img src="https://img.shields.io/badge/demo-live-brightgreen?style=flat-square&logo=vercel" alt="Deployment Status" />
+  </a>
+</p>
+
 ---
 
 ## 📋 Table of Contents
