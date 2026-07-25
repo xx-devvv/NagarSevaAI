@@ -29,7 +29,7 @@ NagarSeva empowers citizens to report public infrastructure issues and unsafe ar
     <img src="https://img.shields.io/github/last-commit/xx-devvv/NagarSevaAI?style=flat-square&logo=git" alt="Last Updated" />
   </a>
   <a href="https://github.com/xx-devvv/NagarSevaAI">
-    <img src="https://img.shields.io/github/repo-size/xx-devvv/NagarSevaAI?style=flat-square&logo=files" alt="Repo Size" />
+    <img src="https://img.shields.io/github/repo-size/xx-devvv/NagarSevaAI?style=flat-square" alt="Repo Size" />
   </a>
   <a href="https://github.com/xx-devvv/NagarSevaAI/blob/main/LICENSE">
     <img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License" />
