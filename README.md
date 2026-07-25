@@ -173,6 +173,8 @@ python -m uvicorn app.main:app --reload --port 8000
 | PostgreSQL | Production database | SQLite (zero-config, built-in) |
 | Redis + Celery | Background task processing | Not required for demo |
 
+> **⚠️ Note:** The [live demo](https://client-xx-devvv-xx-devv.vercel.app) deploys the frontend only. It gracefully falls back to built-in demo data when the backend is unreachable — all features work visually. For the full experience with the persistent SQLite backend, run locally.
+
 > **No paid API keys are needed.** The app runs fully in demo mode out of the box.
 
 ---
@@ -191,7 +193,7 @@ python -m uvicorn app.main:app --reload --port 8000
 | `POST` | `/api/ai/analyze` | AI analysis of complaint text |
 | `POST` | `/api/ai/analyze-image` | AI analysis of uploaded image |
 
-Interactive API docs: [https://client-xx-devvv-xx-devv.vercel.app/docs](https://client-xx-devvv-xx-devv.vercel.app/docs) (when backend is running) or `/docs` on your local backend.
+Interactive API docs are available at `/docs` when running the backend locally.
 
 ---
 
